@@ -1,0 +1,31 @@
+Lab Activity 1 : Add Two Number
+Problem : create a logic design that asks for two number, adds them, and display the sum
+2. Create an Pseudocode
+START
+INPUT num1
+INPUT num2
+PROCESSS sum = num1 + num2
+DISPLAY sum
+END
+
+Lab Activity 2 : Compute the Average of Three Quiz Scores
+Problem : Create a logic design that asks for three quiz scores, computes the average, and displays the result.
+START
+INPUT Scores
+INPUT quiz1
+INPUT quiz2
+INPUT quiz3
+PROCESSS average = (quiz1 + quiz2 + quiz3) /3
+DISPLAY average
+END
+
+Lab Activity 3 : Determine if a Number is even or Odd
+Problem : Create a logic design that asks for a number and dispalys whether the number is even or odd.
+START
+INPUT Number
+IF number MOD 2= 0 Then
+    DISPLAY "Even"
+ELSE
+    DISPLAY "Odd"
+END IF
+END

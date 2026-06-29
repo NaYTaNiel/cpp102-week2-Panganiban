@@ -1,0 +1,30 @@
+Lab Activity 1 : Add Two Number
+Problem : create a logic design that asks for two number, adds them, and display the sum.
+1. Create an algorithm
+step 1: start
+step 2: asks the programmer to enter the first number. store it as num1.
+step 3: asks the programmer to enter the first number. store it as num2.
+step 4: compute sum = num1 + num2
+step 5:display sum.
+step 6:end.
+
+Lab Activity 2 : Compute the Average of Three Quiz Score
+Problem : Create a logic design that asks for three quiz scores, computes the average, and displays the result.
+step 1: start 
+step 2: asks the programmer to enter the three quiz scores. store it as scores
+step 3: asks the programmer to enter the quiz number 1. store it as quiz1
+step 4: asks the programmer to enter the quiz number 2. store it as quiz2
+step 5: asks the programmer to enter the quiz number 3. store it as quiz3
+step 6: compute average = (quiz1 + quiz2 + quiz3)/3
+step 7: asks the programmer to display the result. store it as result
+step 8: dispalys average
+step 9: end
+
+Lab Activity 3 : Determine if a Number is even or Odd
+Problem : Create a logic design that asks for a number and dispalys whether the number is even or odd.
+step 1: start
+step 2: asks the programmer to enter a number. store it as number
+step 3: check if number MOD 2 quals 0
+step 4: if yes, deisplay "Even"
+step 5: if no, display "Odd"
+step 6: End 
